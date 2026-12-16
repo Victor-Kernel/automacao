@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+
+# Arquivos pessoais (nunca versionar)
+Curriculos/
+curriculos/
+*.docx
+*.pdf
+
+# Editores
+.idea/
+.vscode/
